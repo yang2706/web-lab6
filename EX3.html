@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+    }
+    .container{
+        overflow: hidden;
+        width: 100%;
+        height: 50vh;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+    .header{
+        background-color: green;
+        height: 100px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .main{
+        background-color: gray;
+        width: 68%;
+        height: 50px;
+        display: flex;
+        align-items: center;
+       
+        
+    }
+    .sidebar{
+        background-color: red;
+        width: 30%;
+        height: 50px;
+        display: flex;
+        align-items: center;
+       
+       
+    }
+    .footer{
+        background-color: green;
+        height: 100px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+    }
+    .mid{
+        display: flex;
+        width: 100%;
+       padding: 0 10px;
+       gap: 10px;
+        
+       
+
+    }
+    @media (max-width: 900px){
+        .main{
+            width: 48%;
+            height: 60px;
+
+        }
+        .mid{
+            gap: 10px;
+        }
+        .sidebar{
+            width: 48%;
+            height: 60px;
+        }
+        .header{
+            height: 60px;
+        }
+        .footer{
+            height: 60px;
+        }
+    }
+    @media (max-width: 600px){
+        .header{
+            height: 100px;
+        }
+        .footer{
+            height: 100px;
+        }
+        .mid{
+            width: 100%;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .main{
+            width: 96%;
+            height: 60px;
+            
+           
+        }
+        .sidebar{
+            width: 96%;
+            height: 60px;
+            
+        }
+    }
+</style>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Header</h1>
+        </div>
+        <div class="mid">
+            <div class="main">
+                    <h1>main content</h1>
+            </div>
+            <div class="sidebar">
+                <h1>sidebar</h1>
+            </div>
+        </div>
+
+        <div class="footer">
+                <h1>footer</h1>
+        </div>
+    </div>
+</body>
+
+</html>
